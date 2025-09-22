@@ -5,3 +5,4 @@ joblib
 matplotlib
 seaborn
 yfinance>=0.2.18
+ipykernel
